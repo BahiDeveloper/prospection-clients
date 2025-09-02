@@ -1,0 +1,22 @@
+Structure des dossiers à créer :
+
+/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── favicon.ico
+│       └── logo/
+│           ├── logo-1.png  # Logo principal pour le formulaire
+│           └── logo-2.png  # Logo pour la barre de navigation
+├── includes/
+│   ├── config.php
+│   └── header.php
+├── index.php
+├── ajouter_client.php
+├── confirmation.php
+├── liste_clients.php
+├── voir_client.php
+├── modifier_client.php
+├── update_client.php
+└── about.php
